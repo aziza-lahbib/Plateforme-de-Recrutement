@@ -1,0 +1,88 @@
+.dashboard-container {
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+  font-family: Arial, sans-serif;
+}
+
+.banner-section {
+  position: relative;
+  width: 100%;
+  height: 60vh; /* Adjusted height */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding-top: 20px;
+  padding-bottom: 20px;
+  overflow: hidden;
+}
+
+.background-video {
+  position: absolute;
+  top: 5%;
+  left: 50%;
+  width: 100%;
+  height: 100%;
+  transform: translate(-50%, -50%);
+  object-fit: cover;
+  z-index: -1;
+}
+
+.overlay-content {
+  position: relative;
+  text-align: center;
+  color: white;
+  z-index: 1;
+  padding: 20px;
+  max-width: 90%;
+  margin-top: -175px;
+}
+
+.overlay-content h1 {
+  font-size: 3rem;
+  margin-bottom: 1rem;
+}
+
+.overlay-content p {
+  font-size: 1.5rem;
+  margin-bottom: 2rem;
+}
+
+.button-group {
+  display: flex;
+  gap: 10px;
+  justify-content: center;
+}
+
+.btn-view, .btn-post {
+  padding: 10px 20px;
+  border-radius: 5px;
+  text-decoration: none;
+  font-size: 1.2rem;
+}
+
+.btn-view {
+  background-color: #c4a0ab;
+  color: white;
+}
+
+.btn-post {
+  background-color: #c3a0ab;
+  color: white;
+}
+
+.main-content {
+  padding: 20px;
+  margin-top: 20px;
+  background-color: #f9f9f9;
+}
+
+.main-content h2 {
+  font-size: 2rem;
+  color: #333;
+}
+
+.main-content p {
+  font-size: 1.2rem;
+  color: #666;
+}

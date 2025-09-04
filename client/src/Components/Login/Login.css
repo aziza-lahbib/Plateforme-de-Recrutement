@@ -1,0 +1,169 @@
+#login-page * {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  color: #e3e1e390; /* Changer la couleur du texte en blanc */
+
+}
+
+
+body{
+  font-family: 'Arial', sans-serif;
+  background-color: #d8d8d8;
+}
+
+.loginPage {
+  display: flex;
+  height: 100vh;
+  overflow: hidden;
+  justify-content: center; /* Centrer horizontalement */
+  align-items: center; /* Centrer verticalement */
+  position: relative;
+}
+
+.videoContainer {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  z-index: -1;
+}
+
+.backgroundVideo {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.login-container {margin-left: 100px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+  max-width: 500px; /* Réduire la largeur de la carte */
+  padding: 20px;
+  background-color: rgba(16, 11, 23, 0.9);
+  border-radius: 10px;
+  box-shadow: 0 4px 20px rgba(219, 204, 204, 0.1);
+  position: relative;
+  z-index: 1;
+}
+
+.textDivv {
+  text-align: center;
+  margin-bottom: 20px;
+  color: #ece7e7;
+  
+}
+p {
+  font-family: 'Poppins', sans-serif;
+  font-weight: 20;
+  font-size: 20px;
+  color: #3c4955;
+}
+.titlee {
+  font-size: 20px; /* Réduire la taille de la police */
+  margin-bottom: 10px;
+
+    font-family: 'Poppins', sans-serif;
+    font-weight: 600;
+    font-size: 48px;
+    color: #c2cad3;
+ 
+  
+}
+
+.footerDivv {
+  margin-top: 10px;
+}
+
+.btn {margin-top: 50px;
+  margin-left: 200px;
+  background-color: rgba(16, 11, 23, 0.086);
+  color: rgb(237, 240, 233);
+  padding: 10px 10px; /* Ajuster le padding pour le rendre plus petit */
+  border: none;
+  border-radius: 50px;
+  border-color: #ffffff;
+  cursor: pointer;
+  font-size: 14px; /* Réduire la taille de la police */
+  transition: background-color 0.3s ease;
+  border: 2px solid #e2e6e8; 
+}
+.btnn {margin-top: 50px;
+  margin-left: 200px;
+  background-color: rgba(16, 11, 23, 0.086);
+  color: rgb(237, 240, 233);
+  padding: 10px 10px; /* Ajuster le padding pour le rendre plus petit */
+  border: none;
+  border-radius: 50px;
+  border-color: #ffffff;
+  cursor: pointer;
+  font-size: 14px; /* Réduire la taille de la police */
+  transition: background-color 0.3s ease;
+  border: 2px solid #e2e6e8; 
+}
+.btn:hover {
+  background-color: #b39bb7c4;
+}
+
+.formDivv {
+  width: 100%;
+}
+
+.headerDivv {
+  text-align: center;
+  margin-bottom: 50px;
+}
+
+.inputDivv { color: #acabac;
+  margin-bottom: 15px;
+}
+
+label {
+  font-size: 20px;
+  margin-bottom: 5px;
+  display: block;
+}
+
+input {margin-left: 52px;
+  width: 350px;
+  padding: 10px;
+  border: 1px solid #efe8e8;
+  border-radius: 15px;
+  color:  rgba(16, 11, 23, 0.086) ;
+  background-color:  rgba(16, 11, 23, 0.086); /* Couleur de fond du champ (gris foncé) */
+  color: white; /* Texte pendant la saisie */
+
+}
+
+.forgotPassword {
+  display: block;
+  text-align: center;
+  margin-top: 10px;
+}
+
+.forgotPassword a {
+  color: #360b55;
+  text-decoration: none;
+}
+
+.forgotPassword a:hover {
+  text-decoration: underline;
+}
+
+
+
+.userTypeDivv div { color: #acabac;
+  display: flex;
+  flex-direction: row-reverse; /* Inverser l'ordre des éléments */
+  align-items: center; /* Aligner verticalement */
+  margin-bottom: 5px; /* Espacement entre les options */
+}
+
+.userTypeDivv label {
+  margin-right: -100px; /* Espace entre le cercle et le texte */
+}

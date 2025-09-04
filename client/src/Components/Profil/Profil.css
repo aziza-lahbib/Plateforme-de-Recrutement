@@ -1,0 +1,720 @@
+
+
+.profil-title {margin-top: -40px;
+  margin-left: 300px;
+  font-family: 'Montserrat', sans-serif; /* Police moderne et élégante */
+  font-size: 2rem; /* Taille du texte suffisamment grande pour un titre */
+  font-weight: 1000; /* Gras pour accentuer l'importance du titre */
+  color: #333333; /* Gris foncé pour une meilleure lisibilité */
+  text-align: center; /* Centrer le titre */
+  text-transform: uppercase; /* Mettre le texte en majuscules pour un effet élégant */
+  letter-spacing: 1px; /* Espacement des lettres pour une sensation aérée */
+  margin-bottom: 20px; /* Un peu d'espace sous le titre */
+  padding: 10px 0; /* Ajouter un peu d'espace au-dessus et en dessous */
+  background: linear-gradient(45deg, #6a11cb, #2575fc); /* Dégradé de couleurs modernes */
+  color: transparent; /* Rendre le texte transparent pour voir le dégradé à travers */
+  -webkit-background-clip: text; /* Clipper le fond au texte pour un effet visuel sympa */
+  transition: all 0.3s ease; /* Animation fluide pour les effets */
+}
+
+.profil-title:hover {
+  color: #2575fc; /* Changer la couleur au survol */
+  transform: translateY(-5px); /* Effet de léger soulèvement au survol */
+}
+
+
+.profil-button {
+  background-color: #e3c7c700;
+  border: none;
+  border-radius: 5px;
+  padding: 10px 15px;
+  cursor: pointer;
+  margin: 5px;
+
+
+
+  font-family: 'Montserrat', sans-serif; /* Police moderne et élégante */
+  font-weight: 700; /* Gras pour accentuer l'importance du titre */
+  color: #6c2c2c; /* Gris foncé pour une meilleure lisibilité */
+  text-align: center; /* Centrer le titre */
+  text-transform: uppercase; /* Mettre le texte en majuscules pour un effet élégant */
+  letter-spacing: 1px; /* Espacement des lettres pour une sensation aérée */
+  margin-bottom: 20px; /* Un peu d'espace sous le titre */
+  padding: 10px 0; /* Ajouter un peu d'espace au-dessus et en dessous */
+  margin-left: auto; /* Marge automatique à gauche */
+  margin-right: auto; /* Marge automatique à droite */
+
+  
+}
+
+.profil-button:hover {
+  background-color: #b98280bd;
+}
+
+.profil-form {
+  margin-top: 20px;
+}
+
+.profil-form-group {
+  margin-bottom: 15px;
+}
+
+.profil-form-label {     font-family: 'Poppins', sans-serif;
+
+  display: block;
+  font-weight: bold;
+  margin-bottom: 5px;
+  
+}
+
+.profil-form-input {
+  width: 90%;
+  padding: 8px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+}
+
+.profil-submit-button {
+  background-color: #e0e0e000;
+  color: rgb(20, 116, 5);
+  border-color: #218838;
+  border-radius: 5px;
+  padding: 10px 10px;
+  cursor: pointer;
+}
+
+.profil-submit-button:hover {
+  background-color: #218838;
+    color: #333; /* Slightly lighter black */
+
+}
+
+
+
+
+
+.profil-table { margin-left: auto; /* Marge automatique à gauche */
+  margin-right: auto; /* Marge automatique à droite */
+  margin-top: 120px;
+width: 100%;
+  border-collapse: collapse;
+  background-color: #fdfdfd; /* Fond blanc pour un look épuré */
+  border-radius: 8px; /* Coins arrondis */
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1); /* Ombre subtile pour un effet de profondeur */
+}
+
+.profil-table th, .profil-table td {
+  padding: 12px 20px; /* Espacement généreux pour une meilleure lisibilité */
+  text-align: left;
+  font-size: 16px; /* Taille de police agréable et moderne */
+  color: #333333; /* Texte sombre pour une bonne lisibilité */
+}
+
+.profil-table th { 
+  font-family: 'Poppins', sans-serif;
+
+  background-color: #007bff; /* Bleu vif pour l'en-tête */
+  color: white; /* Texte blanc */
+  font-weight: 400px; /* Poids de police plus audacieux pour l'en-tête */
+  text-transform: uppercase; /* Majuscules pour un effet plus élégant */
+  letter-spacing: 1px; /* Espacement des lettres pour un look moderne */
+}
+
+.profil-table td {
+  background-color: #f9f9f9; /* Fond légèrement gris pour les cellules */
+  border: none; /* Pas de bordures visibles entre les cellules */
+  transition: background-color 0.3s ease-in-out; /* Transition fluide pour l'effet hover */
+}
+
+.profil-table tr {
+  border-bottom: 1px solid #f0f0f0; /* Ligne de séparation légère */
+}
+
+/* Effet de survol des cellules */
+.profil-table td:hover {
+  background-color: #e3e3e3; /* Légère teinte plus foncée lors du survol */
+  cursor: pointer; /* Changer le curseur pour une meilleure interaction */
+}
+
+/* Bordure nette sur la première ligne */
+.profil-table tr:first-child td {
+  border-top: 1px solid #007bff; /* Ligne bleue pour la première ligne */
+}
+
+/* Ligne de séparation légère entre les lignes */
+.profil-table tr:nth-child(even) td {
+  background-color: #fafafa; /* Fond plus clair pour les lignes paires */
+}
+
+.profil-table tr:nth-child(odd) td {
+  background-color: #ffffff; /* Fond blanc pour les lignes impaires */
+}
+
+.profil-table tr:hover {
+  background-color: #f0f0f0; /* Fond plus clair pour la ligne entière au survol */
+}
+
+
+
+
+*********************
+
+
+**{
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  color: #0d011390; /* Changer la couleur du texte en blanc */
+
+}
+
+
+.candidatures-container { width: 80%;
+  margin: 20px 0;
+  padding: 15px;
+  background-color: #f9f9f9; /* Fond clair, harmonisé avec la table */
+  border-radius: 8px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  margin-left: auto; /* Marge automatique à gauche */
+  margin-right: auto; /* Marge automatique à droite */
+}
+
+.candidatures-container h3 { 
+  font-weight: 400px; 
+  font-family: 'Poppins', sans-serif;
+  font-size: 1.5rem;
+  margin-bottom: 15px;
+  color: #096dd8; /* Couleur bleue pour le texte pour donner un accent */
+
+
+
+  font-family: 'Montserrat', sans-serif; /* Police moderne et élégante */
+  font-weight: 700; /* Gras pour accentuer l'importance du titre */
+  color: #333333; /* Gris foncé pour une meilleure lisibilité */
+  text-transform: uppercase; /* Mettre le texte en majuscules pour un effet élégant */
+  letter-spacing: 1px; /* Espacement des lettres pour une sensation aérée */
+  margin-bottom: 20px; /* Un peu d'espace sous le titre */
+  padding: 10px 0; /* Ajouter un peu d'espace au-dessus et en dessous */
+
+margin-left: auto; /* Marge automatique à gauche */
+  margin-right: auto; /* Marge automatique à droite */
+
+
+
+
+}
+
+
+.candidatures-list {
+  list-style-type: none;
+  padding: 0;
+}
+
+.candidatures-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 10px;
+  padding: 10px;
+  background: #fff;
+  border: 1px solid #ddd;
+  border-radius: 5px;
+}
+
+.candidatures-item:hover {
+  background-color: #f0f0f0;
+}
+
+.candidatures-item div {
+  font-family: 'Montserrat', sans-serif; /* Police moderne et élégante */
+  font-weight: 700; /* Gras pour accentuer l'importance du titre */
+  color: #333333; /* Gris foncé pour une meilleure lisibilité */
+  text-align: center; /* Centrer le titre */
+  text-transform: uppercase; /* Mettre le texte en majuscules pour un effet élégant */
+  letter-spacing: 1px; /* Espacement des lettres pour une sensation aérée */
+  margin-bottom: 20px; /* Un peu d'espace sous le titre */
+  padding: 10px 0; /* Ajouter un peu d'espace au-dessus et en dessous */
+  background: linear-gradient(45deg, #000000, #eb6b6bdc); /* Dégradé de couleurs modernes */
+  color: transparent; /* Rendre le texte transparent pour voir le dégradé à travers */
+  -webkit-background-clip: text; /* Clipper le fond au texte pour un effet visuel sympa */
+  transition: all 0.3s ease; /* Animation fluide pour les effets */
+}
+
+.candidatures-item a { 
+  color: #2b4663;
+  text-decoration: none;
+  font-family: 'Poppins', sans-serif;
+
+}
+
+.candidatures-item a:hover {
+  text-decoration: underline;
+  font-family: 'Poppins', sans-serif;
+
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+.profil-button-supprimer {
+  background-color: #ffffff; /* Rouge vif */
+  color: rgb(247, 28, 28);
+  border: none;
+  padding: 10px 15px;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 11px;
+  transition: background-color 0.3s;
+}
+
+.profil-button-supprimer:hover {
+  background-color: #d9363e; /* Rouge foncé */
+}
+
+.profil-button-candidatures {
+  background-color: #ffffff; /* Vert */
+  color: rgb(25, 124, 45);
+  border: none;
+  padding: 10px 10px;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 11px;
+  transition: background-color 0.3s;
+}
+
+.profil-button-candidatures:hover {
+  background-color: #388e3c; /* Vert foncé */
+}
+
+.candidatures-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  gap: 20px;
+  margin-top: 20px;
+}
+
+.candidature-card {
+  background-color: #f9f9f9;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  padding: 15px;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+.candidature-card h4 {
+  margin-bottom: 10px;
+  font-size: 18px;
+  color: #333;
+}
+
+.candidature-links a {
+  text-decoration: none;
+  color: #007bff;
+  font-weight: bold;
+  margin-right: 10px;
+}
+
+.candidature-links a:hover {
+  text-decoration: underline;
+}
+.profil-buttons-container {
+  display: flex;
+  gap: 15px; /* Espace entre les boutons */
+}
+
+
+
+
+
+.profil-button-accepter {
+  background: linear-gradient(145deg, #4caf50, #45a049); /* Dégradé moderne */
+  color: white;
+  border: none;
+  padding: 14px 32px; /* Taille globale du bouton plus grande */
+  cursor: pointer;
+  font-size: 1rem;
+  font-weight: 00;
+  border-radius: 50px; /* Forme arrondie pour un style moderne */
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15); /* Ombre douce et nette */
+  transition: all 0.3s ease; /* Transition fluide pour les effets de hover */
+  display: inline-block;
+  text-transform: uppercase; /* Texte en majuscules */
+  width: auto; /* Laisse le bouton s'adapter à son contenu tout en gardant une largeur régulière */
+}
+
+.profil-button-accepter:hover {
+  background: linear-gradient(145deg, #45a049, #4caf50); /* Inverser le dégradé au survol */
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.2); /* Ombre plus marquée au survol */
+  transform: translateY(-3px); /* Effet de surélévation */
+}
+
+.profil-button-refuser {
+  background: linear-gradient(145deg, #f44336, #e53935); /* Dégradé rouge moderne */
+  color: white;
+  border: none;
+  padding: 14px 32px; /* Même taille de bouton que pour le bouton accepter */
+  cursor: pointer;
+  font-size: 1rem;
+  font-weight: 00;
+  border-radius: 50px; /* Forme arrondie */
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15); /* Ombre douce */
+  transition: all 0.3s ease;
+  display: inline-block;
+  text-transform: uppercase;
+  width: auto; /* Laisse le bouton s'adapter à son contenu */
+}
+
+.profil-button-refuser:hover {
+  background: linear-gradient(145deg, #e53935, #f44336); /* Inverser le dégradé au survol */
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.2); /* Ombre plus marquée */
+  transform: translateY(-3px); /* Effet de surélévation */
+}
+
+
+
+.statut-accepte {
+  color: rgb(158, 179, 158);
+  font-weight: bold;
+}
+
+.statut-refuse {
+  color: red;
+  font-weight: bold;
+}
+
+.actions-container {
+  display: flex;
+  gap: 10px;
+}
+
+.profil-button-accepter {
+  background-color: #28a745;
+  color: white;
+  border: none;
+  padding: 5px 10px;
+  cursor: pointer;
+}
+
+.profil-button-refuser {
+  background-color: #dc3545;
+  color: white;
+  border: none;
+  padding: 5px 10px;
+  cursor: pointer;
+}
+
+
+.status-accepté {
+  color: green;
+  font-weight: bold;
+}
+
+.status-refusé {
+  color: rgb(227, 187, 187);
+  font-weight: bold;
+}
+
+.status-en-attente {
+  color: orange;
+  font-weight: normal;
+}
+
+
+
+.statut-gras {
+  font-weight: bold;
+  color: #430ca290;
+  font-size: 19px;
+
+}
+
+
+
+
+
+
+
+
+
+
+
+.profil-container { background-color: #007bff;
+  padding: 20px;
+  height: 1500px;
+  max-width: 1200px;
+  margin: 0 auto;
+  border-radius: 8px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+  
+}
+
+
+
+.profil-card {  height: 1500px;
+
+  background-color: white;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  width: 1100px;
+  max-width: 1500px;
+  margin: auto;
+}
+
+/* Titre du profil */
+.profil-title {
+  text-align: center;
+  font-size: 24px;
+  margin-bottom: 20px;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+/* Style global de la carte d'informations */
+.profil-info-card {
+  background-color: #f9f9f9; /* Gris clair pour la carte */
+  border-radius: 12px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 7); /* Ombre légère pour un effet de profondeur */
+  padding: 20px;
+  margin: 20px 0;
+  font-family: 'Arial', sans-serif;
+  border: 1px solid #e0e0e0; /* Bordure fine pour délimiter la carte */
+  margin-left: auto; /* Marge automatique à gauche */
+  margin-right: auto; /* Marge automatique à droite */
+}
+
+/* Style du titre de la section */
+.profil-info-card h3 { 
+  font-family: 'Montserrat', sans-serif; /* Police moderne et élégante */
+  font-size: 2rem; /* Taille du texte suffisamment grande pour un titre */
+  font-weight: 700; /* Gras pour accentuer l'importance du titre */
+  text-align: center; /* Centrer le titre */
+  text-transform: uppercase; /* Mettre le texte en majuscules pour un effet élégant */
+  letter-spacing: 1px; /* Espacement des lettres pour une sensation aérée */
+  margin-bottom: 20px; /* Un peu d'espace sous le titre */
+  padding: 10px 0; /* Ajouter un peu d'espace au-dessus et en dessous */
+  font-size: 26px;
+  border-bottom: 2px solid #007bff; /* Ligne bleue sous le titre */
+  padding-bottom: 10px;
+  margin-bottom: 20px;
+}
+
+/* Détails des informations dans la carte */
+.profil-info-details {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 20px;
+}
+
+/* Style de chaque ligne d'information */
+.profil-info-details p {
+  font-size: 16px;
+  line-height: 1.6;
+  margin: 0;
+}
+
+/* Style du lien vers le site web */
+.profil-info-details a {
+  color: #007bff; /* Bleu pour le lien */
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.profil-info-details a:hover {
+  text-decoration: underline; /* Sous-lignage lors du survol */
+  color: #0056b3; /* Bleu foncé au survol */
+}
+
+/* Accent sur les labels (texte en gras) */
+.profil-info-details strong {
+  font-family: 'Montserrat', sans-serif; /* Police moderne et élégante */
+  font-weight: 700; /* Gras pour accentuer l'importance du titre */
+  color: #333333; /* Gris foncé pour une meilleure lisibilité */
+  text-align: center; /* Centrer le titre */
+  text-transform: uppercase; /* Mettre le texte en majuscules pour un effet élégant */
+  letter-spacing: 1px; /* Espacement des lettres pour une sensation aérée */
+  margin-bottom: 20px; /* Un peu d'espace sous le titre */
+  padding: 10px 0; /* Ajouter un peu d'espace au-dessus et en dessous */
+}
+/* Mise en page réactive pour les écrans larges */
+@media (min-width: 768px) {
+  .profil-info-details {
+    grid-template-columns: 1fr 1fr; /* Deux colonnes sur les grands écrans */
+    gap: 30px;
+  }
+
+  .profil-info-details p {
+    font-size: 18px;
+  }
+}
+
+
+
+
+
+
+
+
+
+
+
+/* 🌟 Navbar Élégante */
+.navbar {
+  background: rgba(255, 255, 255, 0.15); /* Fond translucide */
+  backdrop-filter: blur(10px); /* Effet flou pour un style premium */
+  display: flex;
+  align-items: center; /* Centre verticalement tous les éléments */
+  justify-content: space-between;
+  height: 140px; /* Hauteur de la navbar */
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  padding: 0 20px; /* Ajout de padding pour espacer les éléments de manière équilibrée */
+}
+
+/* 📌 Conteneur pour le logo */
+.logo-container {
+  margin-left: -770px;
+  display: flex;
+  align-items: center; /* Centre le logo verticalement */
+  justify-content: flex-start; /* Aligne le logo à gauche */
+  height: 100%; /* Occupe toute la hauteur de la navbar */
+}
+
+/* 📌 Logo */
+.logo-img {
+  height: 110px; /* Ajuste la taille du logo */
+  width: auto;
+  /* Pas de marge-left pour que l'image soit bien positionnée */
+}
+
+
+/* 📌 Liste des liens */
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 25px;
+  padding: 0;
+  margin: 0;
+}
+
+/* 🖱️ Liens */
+.nav-item {
+  text-decoration: none;
+  color: white;
+  font-size: 1rem;
+  font-weight: 500;
+  padding: 10px 15px;
+  border-radius: 8px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  transition: all 0.3s ease-in-out;
+}
+
+/* ✨ Effet hover */
+.nav-item:hover {
+  background: rgba(255, 255, 255, 0.2);
+  transform: scale(1.1);
+}
+
+/* 🔘 Bouton de connexion */
+.nav-button {
+  margin-left: 20px;
+  margin-top: 60px;
+  background: linear-gradient(90deg, #ed3b0e, #fad0c4);
+  border: none;
+  padding: 10px 20px;
+  font-size: 1rem;
+  color: white;
+  border-radius: 20px;
+  cursor: pointer;
+  transition: 0.3s ease-in-out;
+  font-weight: 600;
+}
+
+/* 🎭 Hover bouton */
+.nav-button:hover {
+  transform: scale(1.1);
+  opacity: 0.9;
+}
+
+/* 📱 Responsive */
+@media screen and (max-width: 768px) {
+  .navbar {
+    flex-direction: column;
+    gap: 15px;
+  }
+  .nav-links {
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+  }
+}
+
+.navbar .buttons {
+  display: flex;
+  gap: 0px; /* Espace entre chaque bouton */
+}
+
+
+
+
+
+.offres-titre-modern1 {
+  
+  margin-top: 100px;
+  font-family: 'Roboto', sans-serif;
+  font-size: 2.2rem; /* Taille légèrement plus grande pour un look moderne */
+  font-weight: 600; /* Poids de police plus lourd */
+  color: #333333; /* Gris foncé pour un contraste élégant */
+  text-transform: uppercase;
+  letter-spacing: 2px; /* Espacement des lettres pour aérer le texte */
+  margin-bottom: -80px; /* Espacement en bas pour une meilleure lisibilité */
+  position: relative;
+  padding-bottom: 10px;
+}
+
+.offres-titre-modern1::after {
+  content: "";
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 60px; /* Légèrement plus large pour un effet plus marquant */
+  height: 3px;
+  background-color: #5b35bd; /* Couleur bleue moderne */
+  border-radius: 5px; /* Coins arrondis pour une finition élégante */
+}
+
+
+
+td {
+  font-size: 8rem; /* Ajustez la taille selon vos préférences */
+  font-weight: bold; /* Rend le texte en gras pour plus de visibilité */
+  color: #333; /* Couleur foncée pour un meilleur contraste */
+}

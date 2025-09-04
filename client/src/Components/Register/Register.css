@@ -1,0 +1,37 @@
+.container {margin-left: 500px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    max-width: 500px; /* Réduire la largeur de la carte */
+    padding: 20px;
+    background-color: rgba(16, 11, 23, 0.9);
+    border-radius: 10px;
+    box-shadow: 0 4px 20px rgba(219, 204, 204, 0.1);
+    position: relative;
+    z-index: 1;
+    margin-top: 90px;
+  }
+  .pp{  
+  margin-top: 30px;
+      font-family: 'Poppins', sans-serif;
+      font-weight: 600;
+      font-size: 30px;
+      color: #c2cad3;
+
+  }
+  .textt{margin-left: 135px;}
+  .btnn {margin-top: 50px;
+    margin-left: 20px;
+    background-color: rgba(16, 11, 23, 0.086);
+    color: rgb(237, 240, 233);
+    padding: 10px 10px; /* Ajuster le padding pour le rendre plus petit */
+    border: none;
+    border-radius: 50px;
+    border-color: #ffffff;
+    cursor: pointer;
+    font-size: 14px; /* Réduire la taille de la police */
+    transition: background-color 0.3s ease;
+    border: 2px solid #e2e6e8; 
+  }

@@ -1,0 +1,188 @@
+/* Importer une police moderne */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap');
+
+/* Style global */
+
+
+/* Style du conteneur principal */
+.profil-containerR {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background: linear-gradient(135deg, #1e3c72, #a3adbe);
+    padding: 20px;
+}
+
+/* Style de la carte d'information */
+.profil-info-cardR {
+  margin-left: 95px;
+    background: rgba(255, 255, 255, 0.1); /* Effet verre plus subtil */
+    backdrop-filter: blur(20px);
+    border-radius: 24px;
+    box-shadow: 0 12px 24px rgba(0, 0, 0, 0.3);
+    max-width: 600px;
+    width: 100%;
+    padding: 40px;
+    text-align: center;
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    transition: transform 0.3s ease-in-out, box-shadow 0.3s ease-in-out;
+}
+
+.profil-info-cardR:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 16px 32px rgba(0, 0, 0, 0.4);
+}
+
+/* Style des titres */
+.profil-info-cardR h3 {
+  color: #a53355a5; /* Couleur de base */
+  font-size: 36px;
+  margin-bottom: 20px;
+  font-weight: 600;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+  background: linear-gradient(135deg, #fefcfca5, #b73174); /* Dégradé de couleur */
+  -webkit-background-clip: text; /* Appliquer le dégradé au texte */
+  -webkit-text-fill-color: transparent; /* Rendre le texte transparent */
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.2); /* Ombre portée pour la profondeur */
+  transition: all 0.3s ease-in-out; /* Transition fluide */
+}
+
+.profil-info-cardR h3:hover {
+  transform: scale(1.05); /* Légère mise à l'échelle au survol */
+  text-shadow: 4px 4px 8px rgba(0, 0, 0, 0.3); /* Ombre plus prononcée au survol */
+}
+
+/* Style des paragraphes avec les informations */
+.profil-info-cardR p {
+    color: #000000;
+    font-size: 18px;
+    margin: 20px 0;
+    line-height: 1.8;
+    opacity: 0.9;
+}
+
+/* Style des liens */
+.profil-info-cardR a {
+    display: inline-block;
+    background: linear-gradient(135deg, #ff7eb3, #ff4f81);
+    color: #e5e2e2;
+    padding: 14px 28px;
+    margin-top: 25px;
+    border-radius: 50px;
+    text-decoration: none;
+    font-weight: 500;
+    transition: background 0.3s ease-in-out, transform 0.2s ease-in-out;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.2);
+}
+
+.profil-info-cardR a:hover {
+    background: linear-gradient(135deg, #ff4f81, #ff1a5e);
+    transform: translateY(-3px);
+    box-shadow: 0 6px 12px rgba(0, 0, 0, 0.3);
+}
+
+/* Animation d'apparition */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(-20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.profil-info-cardR {
+    animation: fadeIn 0.8s ease-in-out;
+}
+
+/* Effet de fond animé */
+.profil-containerR::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: radial-gradient(circle, rgba(255, 255, 255, 0.1) 10%, transparent 10.01%);
+    background-size: 20px 20px;
+    animation: moveBackground 10s linear infinite;
+    z-index: -1;
+}
+
+@keyframes moveBackground {
+    from {
+        transform: translateY(0);
+    }
+    to {
+        transform: translateY(-200px);
+    }
+}
+
+/* Style de chargement moderne et remarquable */
+.profil-containerR p {
+  font-size: 18px;
+  color: #f1f1f1; /* Couleur de base */
+  opacity: 0.8;
+  font-weight: 500; /* Texte légèrement plus gras */
+  text-align: center; /* Centrer le texte */
+  margin: 20px 0; /* Espacement autour du texte */
+  position: relative; /* Pour les animations */
+}
+
+/* Animation de pulsation pour le texte */
+@keyframes pulse {
+  0% {
+      opacity: 0.8;
+      transform: scale(1);
+  }
+  50% {
+      opacity: 1;
+      transform: scale(1.05);
+  }
+  100% {
+      opacity: 0.8;
+      transform: scale(1);
+  }
+}
+
+.profil-containerR p {
+  animation: pulse 3s infinite ease-in-out; /* Appliquer l'animation */
+}
+
+
+/* Ajouter un effet de surbrillance au survol */
+.profil-containerR p:hover {
+  color: #ff6b6b; /* Changement de couleur au survol */
+  opacity: 1;
+  transition: color 0.3s ease, opacity 0.3s ease;
+}
+
+/* Ajouter un effet de fond animé */
+.profil-containerR {
+  position: relative;
+  overflow: hidden;
+}
+
+.profil-containerR::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: -100%;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.2), transparent);
+  animation: shine 2s infinite;
+}
+
+@keyframes shine {
+  0% {
+      left: -100%;
+  }
+  100% {
+      left: 100%;
+  }
+}

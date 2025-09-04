@@ -1,0 +1,690 @@
+/* Container principal */
+.profil-candidat-containerr {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 50px;
+  font-family: 'Roboto', sans-serif;
+  background: linear-gradient(135deg, #f5f7fa, #e0e7ff);
+  border-radius: 20px;
+  box-shadow: 0 20px 50px rgba(0, 0, 0, 0.1);
+}
+
+/* Message de bienvenue */
+.profil-candidat-welcome-message {
+  text-align: center;
+  font-size: 40px;
+  color: #1e3a8a;
+  font-weight: 900;
+  margin-bottom: 50px;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+}
+
+/* Bouton de déconnexion */
+.profil-candidat-logout-button {
+  display: block;
+  margin: 0 auto 30px;
+  padding: 18px 40px;
+  font-size: 22px;
+  color: #fff;
+  background-color: #ff6200;
+  border: none;
+  border-radius: 50px;
+  cursor: pointer;
+  transition: all 0.4s ease-out;
+  text-transform: uppercase;
+}
+
+.profil-candidat-logout-button:hover {
+  background-color: #e55400;
+  transform: translateY(-5px) scale(1.05);
+}
+
+/* Titre des offres */
+.profil-candidat-offers-title {
+  font-size: 30px;
+  margin-bottom: 40px;
+  text-align: center;
+  color: #333;
+  font-weight: 700;
+  letter-spacing: 1px;
+  text-transform: capitalize;
+}
+
+/* Grid des offres */
+.profil-candidat-offers-gridd {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(350px, 1fr));
+  gap: 35px;
+  margin-top: 40px;
+}
+
+/* Carte d'offre */
+.profil-candidat-offer-cardd {
+  padding: 25px;
+  background: #fff;
+  border-radius: 16px;
+  box-shadow: 0 15px 40px rgba(0, 0, 0, 0.08);
+  transition: transform 0.4s ease, box-shadow 0.4s ease;
+  border: 1px solid #f1f5f9;
+}
+
+.profil-candidat-offer-cardd:hover {
+  box-shadow: 0 25px 70px rgba(0, 0, 0, 0.1);
+  transform: translateY(-10px) scale(1.02);
+}
+
+/* Titre de l'offre */
+.profil-candidat-offer-title {
+  font-size: 24px;
+  color: #4caf50;
+  font-weight: 700;
+  margin-bottom: 20px;
+  transition: color 0.4s ease-in-out;
+}
+
+.profil-candidat-offer-title:hover {
+  color: #388e3c;
+}
+
+/* Description de l'offre */
+.profil-candidat-offer-description {
+  font-size: 18px;
+  color: #555;
+  line-height: 1.8;
+  margin-bottom: 20px;
+}
+
+/* Informations supplémentaires sur l'offre */
+.profil-candidat-offer-salaire,
+.profil-candidat-offer-lieu,
+.profil-candidat-offer-idu {
+  font-size: 16px;
+  color: #888;
+  margin-bottom: 10px;
+  transition: color 0.4s ease-in-out;
+}
+
+.profil-candidat-offer-salaire:hover,
+.profil-candidat-offer-lieu:hover,
+.profil-candidat-offer-idu:hover {
+  color: #4caf50;
+}
+
+/* Message si aucune offre disponible */
+.profil-candidat-no-offers-message {
+  text-align: center;
+  color: #777;
+  font-size: 22px;
+  font-weight: 600;
+}
+
+/* Modale */
+.candidature-modal-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.7);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 9999;
+}
+
+.candidature-modal-content {
+  background-color: #fff;
+  padding: 40px;
+  border-radius: 12px;
+  width: 700px;
+  max-width: 95%;
+  box-shadow: 0 20px 50px rgba(0, 0, 0, 0.1);
+  transition: all 0.4s ease-in-out;
+}
+
+/* Titre modale */
+.candidature-modal-title {
+  font-size: 36px;
+  margin-bottom: 30px;
+  color: #ff6200;
+  font-weight: 900;
+  text-transform: uppercase;
+}
+
+/* Champs de formulaire */
+.candidature-modal-form div {
+  margin-bottom: 25px;
+}
+
+/* Label */
+.candidature-modal-form label {
+  font-size: 20px;
+  font-weight: 600;
+  margin-bottom: 12px;
+  color: #333;
+}
+
+
+
+
+/* Input de fichier */
+.candidature-modal-input-file {
+  width: 100%;
+  padding: 16px;
+  margin: 12px 0;
+  border: 1px solid #dcdfe1;
+  border-radius: 10px;
+  background-color: #f7f9fc;
+  transition: border 0.3s ease;
+}
+
+.candidature-modal-input-file:focus {
+  border-color: #3498db;
+}
+
+/* Boutons de navigation */
+.profil-candidat-navigation button,
+.profil-candidat-tabs button {
+  margin: 15px;
+  padding: 16px 32px;
+  background-color: #3498db;
+  color: #fff;
+  border: none;
+  border-radius: 50px;
+  cursor: pointer;
+  transition: all 0.4s ease-out;
+  font-size: 18px;
+}
+
+
+.profil-candidat-search-input {
+  width: 100%;
+  padding: 16px;
+  font-size: 18px;
+  border-radius: 10px;
+  border: 1px solid #dcdfe1;
+  background-color: #f9f9f9;
+  transition: background-color 0.3s ease;
+}
+
+.profil-candidat-search-input:focus {
+  background-color: #e0e7ff;
+}
+
+
+
+
+
+
+
+
+
+.profil-title1 {
+  position: relative;
+  top: -20px; /* Ajuste la position sans margin négatif */
+  left: 245px;
+  font-family: 'Montserrat', sans-serif;
+  font-size: 2rem;
+  font-weight: 1000;
+  color: #333;
+  text-align: center;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  padding: 10px 0;
+  background: linear-gradient(45deg, #6a11cb, #2575fc);
+  -webkit-background-clip: text;
+  color: transparent;
+  transition: all 0.3s ease;
+}
+
+.profil-title1:hover {
+  color: #2575fc;
+  transform: translateY(-5px);
+}
+.profil-title1 {
+  text-align: center;
+  font-size: 24px;
+  margin-bottom: 20px;
+}
+
+
+.navbar1 {
+  background: rgba(255, 255, 255, 0.15);
+  backdrop-filter: blur(10px);
+  display: flex;
+  align-items: center;
+  justify-content: center; /* Centre les éléments */
+  gap: 20px; /* Espace entre les éléments */
+  height: 240px; /* Hauteur réduite */
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  padding: 10px 20px;
+}
+
+
+/* 📱 Responsive */
+@media screen and (max-width: 768px) {
+  .navbar1 {
+    flex-direction: column;
+    gap: 15px;
+  }
+  .nav-links {
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+  }
+}
+
+.navbar1 .buttons {
+  display: flex;
+  gap: 0px; /* Espace entre chaque bouton */
+}
+
+
+
+.logo-container1 {
+  margin-left: -600px;
+  display: flex;
+  align-items: center; /* Centre le logo verticalement */
+  justify-content: flex-start; /* Aligne le logo à gauche */
+  height: 100%; /* Occupe toute la hauteur de la navbar */
+}
+
+/* 📌 Logo */
+.logo-img1 {
+  height: 120px; /* Ajuste la taille du logo */
+  width: auto;
+  /* Pas de marge-left pour que l'image soit bien positionnée */
+}
+
+
+
+
+.nav-button1 {
+  
+  margin-left: 20px;
+  margin-top: 160px;
+  background: linear-gradient(135deg, #e6532f, #fad0c4);
+  border: none;
+  padding: 10px 20px;
+  font-size: 1rem;
+  color: white;
+  border-radius: 20px;
+  cursor: pointer;
+  transition: 0.3s ease-in-out;
+  font-weight: 600;
+}
+
+/* 🎭 Hover bouton */
+.nav-button1:hover {
+  transform: scale(1.1);
+  opacity: 0.9;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+.search-container {  margin-bottom: 44px;
+
+margin-left:260px ; 
+ display: flex;
+  align-items: center;
+  background: rgba(255, 255, 255, 0.2); /* Fond translucide */
+  border-radius: 30px; /* Bord arrondi pour un look moderne */
+  padding: 8px 15px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1); /* Ombre légère */
+  backdrop-filter: blur(8px); /* Effet flou */
+  width: 100%;
+  max-width: 400px; /* Largeur max pour éviter un champ trop long */
+}
+
+.search-container input {
+  border: none;
+  outline: none;
+  background: transparent;
+  padding: 10px;
+  flex: 1; /* Permet au champ de s'adapter à l'espace */
+  font-size: 16px;
+  color: #333;
+
+}
+
+.search-container input::placeholder {
+  color: #888;
+}
+
+.search-container button {
+
+
+  background: linear-gradient(135deg, #198f1d, #8dce8f); /* Dégradé moderne */
+  border: none;
+  padding: 10px 15px;
+  color: white;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+  border-radius: 20px; /* Bord arrondi */
+  transition: background 0.3s ease-in-out;
+}
+
+.search-container button:hover {
+  background: linear-gradient(135deg, #66BB6A, #388E3C); /* Changement au survol */
+}
+
+
+
+.offres-titre-modern {
+  margin-top: 70px;
+  font-family: 'Roboto', sans-serif;
+  font-size: 2rem; /* Taille légèrement plus grande pour un look moderne */
+  font-weight: 600; /* Poids de police plus lourd */
+  color: #333333; /* Gris foncé pour un contraste élégant */
+  text-transform: uppercase;
+  letter-spacing: 2px; /* Espacement des lettres pour aérer le texte */
+  margin-bottom: 25px; /* Espacement en bas pour une meilleure lisibilité */
+  position: relative;
+  padding-bottom: 10px;
+}
+
+.offres-titre-modern::after {
+  content: "";
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 60px; /* Légèrement plus large pour un effet plus marquant */
+  height: 3px;
+  background-color: #5b35bd; /* Couleur bleue moderne */
+  border-radius: 5px; /* Coins arrondis pour une finition élégante */
+}
+
+
+
+
+
+
+
+
+
+
+
+/* Cibler uniquement le bouton avec la classe "postuler-btn" */
+.postuler-btn {
+  padding: 14px 14px; /* Taille généreuse pour un bouton imposant */
+  font-size: 1rem; /* Texte bien visible */
+  font-weight: 700; /* Texte en gras */
+  text-transform: uppercase; /* Majuscules pour plus de force */
+  background: linear-gradient(135deg, #5b04b7, #1853b9); /* Dégradé orange vif pour un effet de dynamisme */
+  color: #fff; /* Texte en blanc pour contraster */
+  border: none;
+  border-radius: 50px; /* Coins arrondis pour un look élégant */
+  cursor: pointer;
+  transition: transform 0.3s ease, box-shadow 0.3s ease, background 0.3s ease; /* Transitions fluides */
+  position: relative;
+  overflow: hidden;
+  box-shadow: 0 2px 15px rgba(0, 0, 0, 0.15); /* Ombre subtile pour un effet de profondeur */
+}
+
+/* Effet de survol */
+.postuler-btn:hover {
+  background: linear-gradient(135deg, #046921, #67c84a); /* Inverser le dégradé pour un effet vif */
+  transform: translateY(-10px); /* Faire s'élever le bouton pour l'effet interactif */
+  box-shadow: 0 15px 30px rgba(0, 0, 0, 0.2); /* Ombre plus marquée */
+}
+
+/* Effet au clic */
+.postuler-btn:active {
+  transform: translateY(2px); /* Petit effet d'enfoncement lors du clic */
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2); /* Ombre plus subtile */
+}
+
+/* Ajout d'un effet de lumière dynamique */
+.postuler-btn::after {
+  content: '';
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 300%; /* Un effet plus large pour donner l'illusion d'une lumière éclatante */
+  height: 300%;
+  background: rgba(255, 255, 255, 0.2);
+  border-radius: 50%;
+  transform: translate(-50%, -50%);
+  transition: all 0.4s ease;
+  pointer-events: none; /* Empêche l'interférence avec les clics */
+}
+
+/* Effet lors du survol pour faire rayonner la lumière */
+.postuler-btn:hover::after {
+  width: 7;
+  height: 0;
+  opacity: 0; /* Disparaît pour laisser place à un éclat lumineux */
+}
+
+
+
+
+
+
+
+
+/* Style de l'en-tête avec effet élégant */
+h4.offre-titre {
+  font-family: 'Montserrat', sans-serif;
+  font-size: 28px;
+  font-weight: 600;
+  color: #222;
+  letter-spacing: 1.2px;
+  text-transform: uppercase;
+  margin-bottom: 12px;
+  position: relative;
+  padding-bottom: 5px;
+  border-bottom: 3px solid #5b35bd; /* Ligne sous le titre */
+}
+
+/* Style du paragraphe de description */
+p.offre-description {
+  font-family: 'Lora', serif;
+  font-size: 18px;
+  color: #555;
+  line-height: 1.8;
+  margin-bottom: 20px;
+  font-style: italic;
+  opacity: 0.85;
+}
+
+/* Style des informations spécifiques (salaire, lieu, etc.) */
+p.offre-info {
+  font-family: 'Lora', serif;
+  font-size: 18px;
+  color: #333;
+  margin-bottom: 12px;
+  font-weight: 500;
+}
+
+/* Accent sur les mots importants */
+p.offre-info strong {
+  color: #222;
+  font-weight: 700;
+  font-size: 1.5rem; /* Texte bien visible */
+  font-weight: 700; /* Texte en gras */
+}
+
+/* Style de la section générale */
+.offre-container {
+  background-color: #f9f9f9;
+  padding: 30px 40px;
+  border-radius: 10px;
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.12);
+  margin: 20px 0;
+  max-width: 800px;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.offre-container:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 12px 40px rgba(0, 0, 0, 0.15);
+}
+
+/* Style des lignes de séparation */
+.offre-container p {
+  padding-bottom: 10px;
+  position: relative;
+}
+
+.offre-container p:last-child {
+  border-bottom: none;
+}
+
+/* Effet visuel sur les titres et paragraphes */
+h4.offre-titre::after {
+  content: '';
+  position: absolute;
+  left: 0;
+  bottom: -5px;
+  width: 100%;
+  height: 3px;
+  transition: all 0.3s ease;
+}
+
+.offre-container p.offre-description:hover {
+  opacity: 1;
+  transform: translateY(-3px);
+  transition: all 0.3s ease;
+}
+
+.offre-container p.offre-info {
+  border-bottom: 1px solid #ddd;
+  padding-bottom: 8px;
+  transition: color 0.3s ease;
+}
+
+.offre-container p.offre-info:hover {
+  color: #4CAF50; /* Changement de couleur au survol */
+}
+
+
+
+
+
+
+
+
+
+
+.profil-candidat-form1 {
+margin-top: 4444px;  
+max-width: 600px;
+  margin: 0 auto;
+  padding: 2rem;
+  background: #ffffff;
+  border-radius: 12px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+  font-family: 'Inter', sans-serif;
+}
+
+.profil-candidat-form1 h3 {
+  font-size: 1.5rem;
+  font-weight: 600;
+  color: #1a1a1a;
+  margin-bottom: 1.5rem;
+  text-align: center;
+}
+
+.profil-candidat-form1 label {
+  display: block;
+  font-size: 1rem;
+  color: #333;
+  margin-bottom: 0.5rem;
+}
+
+.profil-candidat-form1 input[type="file"] {
+  margin-left:0px;
+  width: 100%;
+  padding: 1rem;
+  margin-bottom: 1.5rem;
+  border: 2px dashed #3439c4;
+  border-radius: 8px;
+  background: #f9f9f9;
+  color: #555;
+  font-size: 0.9rem;
+  cursor: pointer;
+  transition: border-color 0.3s ease;
+}
+
+.profil-candidat-form1 input[type="file"]:hover {
+  border-color: #007bff;
+}
+
+.profil-candidat-form1 textarea {
+  width: 100%;
+  padding: 0.75rem;
+  margin-bottom: 0rem;
+  border: 1px solid #1e32c8;
+  border-radius: 8px;
+  background: #f9f9f9;
+  font-size: 0.9rem;
+  color: #333;
+  resize: vertical;
+  transition: border-color 0.3s ease;
+}
+
+.profil-candidat-form1 textarea:focus {
+  border-color: #ff0000;
+  outline: none;
+}
+
+.profil-candidat-form1 .nav-button {
+margin-left: 150px;
+  display: inline-block;
+  width: 100px;
+  padding: 0.5rem;
+  border: none;
+  border-radius: 8px;
+  font-size: 1rem;
+  font-weight: 500;
+  color: #fff;
+  background: linear-gradient(135deg, #5500ff, #0056b3);
+  cursor: pointer;
+  transition: background 0.3s ease, transform 0.2s ease;
+}
+
+.profil-candidat-form1 .nav-button:hover {
+  background: linear-gradient(135deg, #0056b3, #003d80);
+  transform: translateY(-2px);
+}
+
+.profil-candidat-form1 .nav-button:active {
+  transform: translateY(0);
+}
+
+.profil-candidat-form1 .nav-button:last-child {
+  margin-left: 4%;
+  background: linear-gradient(135deg, #6c757d, #5a6268);
+}
+
+.profil-candidat-form1 .nav-button:last-child:hover {
+  background: linear-gradient(135deg, #5a6268, #484e53);
+}
+
+
+
+.offres-titre-modern2 {
+  margin-top: 0px;
+  font-family: 'Roboto', sans-serif;
+  font-size: 2rem; /* Taille légèrement plus grande pour un look moderne */
+  font-weight: 600; /* Poids de police plus lourd */
+  color: #333333; /* Gris foncé pour un contraste élégant */
+  text-transform: uppercase;
+  letter-spacing: 2px; /* Espacement des lettres pour aérer le texte */
+  margin-bottom: 14px; /* Espacement en bas pour une meilleure lisibilité */
+  position: relative;
+  padding-bottom: 10px;
+}

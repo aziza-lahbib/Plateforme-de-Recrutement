@@ -1,0 +1,118 @@
+/* Container principal */
+.container {
+    margin-left: 500px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    max-width: 500px; /* Réduire la largeur de la carte */
+    padding: 20px;
+    background-color: rgba(16, 11, 23, 0.9);
+    border-radius: 10px;
+    box-shadow: 0 4px 20px rgba(219, 204, 204, 0.1);
+    position: relative;
+    z-index: 1;
+    margin-top: 90px;
+  }
+  
+  /* Titre principal */
+  .pp {
+    margin-top: 30px;
+    font-family: 'Poppins', sans-serif;
+    font-weight: 600;
+    font-size: 30px;
+    color: #c2cad3;
+  }
+  
+  /* Texte de pied de page */
+  .textt {
+    margin-left: 135px;
+  }
+  
+  /* Bouton de connexion */
+  .btnn {
+    margin-top: 50px;
+    margin-left: 20px;
+    background-color: rgba(16, 11, 23, 0.086);
+    color: rgb(237, 240, 233);
+    padding: 10px 10px; /* Ajuster le padding pour le rendre plus petit */
+    border: none;
+    border-radius: 50px;
+    border-color: #ffffff;
+    cursor: pointer;
+    font-size: 14px; /* Réduire la taille de la police */
+    transition: background-color 0.3s ease;
+    border: 2px solid #e2e6e8;
+  }
+  
+  /* Formulaire et champs d'entrée */
+  .formDiv {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+  }
+  
+  /* Style pour chaque champ de formulaire */
+  .inputDiv {
+    margin: 10px 0;
+    width: 100%;
+  }
+  
+  .inputDiv label {
+    font-family: 'Poppins', sans-serif;
+    font-weight: 500;
+    color: #c2cad3;
+  }
+  
+  .inputDiv input, .inputDiv textarea {
+    width: 100%;
+    padding: 10px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+    font-size: 14px;
+    margin-top: 5px;
+    background-color: rgba(255, 255, 255, 0.1);
+    color: #fff;
+  }
+  
+  .inputDiv input:focus, .inputDiv textarea:focus {
+    outline: none;
+    border-color: #e2e6e8;
+  }
+  
+  /* Style pour le bouton de soumission */
+  button {
+    margin-top: 20px;
+    padding: 12px 20px;
+    background-color: rgba(16, 11, 23, 0.9);
+    color: #c2cad3;
+    border: none;
+    border-radius: 50px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+    font-size: 16px;
+  }
+  
+  button:hover {
+    background-color: rgba(16, 11, 23, 0.7);
+  }
+  
+  /* Footer et lien vers la page de connexion */
+  .footerDiv {
+    margin-top: 30px;
+    text-align: center;
+  }
+  
+  .footerDiv .textt {
+    color: #c2cad3;
+    font-size: 14px;
+  }
+  
+  .footerDiv .btnn {
+    font-size: 14px;
+    margin-top: 10px;
+  }
+  
